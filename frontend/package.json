@@ -1,0 +1,24 @@
+{
+  "name": "sports-data-lab-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Frontend React de Sports Data Lab (ranking de jugadores y predicción de partidos).",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "axios": "^1.7.7",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.27.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.1.0",
+    "autoprefixer": "^10.4.22",
+    "postcss": "^8.4.47",
+    "tailwindcss": "^3.4.13",
+    "vite": "^5.4.0"
+  }
+}

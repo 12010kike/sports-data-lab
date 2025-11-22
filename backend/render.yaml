@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: sports-data-lab-backend
+    env: node
+    rootDir: backend
+    buildCommand: "npm install"
+    startCommand: "npm start"
+    envVars:
+      - key: PORT
+        value: 4000
+      # El resto (PGHOST, PGUSER, etc.) los configuras desde el panel de Render
